@@ -14,7 +14,7 @@
 
 :game_die: Randomizer for Civilization V: [Live Project](https://sempris.github.io/civ_randomizer/), [Repository](https://github.com/Sempris/civ_randomizer)
 
-:mask: [COVID-19 Info](https://covid19-info-sempris.netlify.app/)
+:mask: COVID-19 Info: [Live Project](https://covid19-info-sempris.netlify.app/), [Repository](https://github.com/Sempris/covid-19)
 
 📽️ Movie Aggregator: [Live Project](https://rate-mix.cc/), [Repository](https://github.com/Sempris/movie-aggregator)
 

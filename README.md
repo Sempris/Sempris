@@ -12,13 +12,13 @@
 
 🌱 [Meter reading](https://github.com/Sempris/allotment) for allotment garden associations
 
-:game_die: **[Randomizer](https://sempris.github.io/civ_randomizer/)**
+:game_die: [Randomizer](https://sempris.github.io/civ_randomizer/)
 
-:mask: **[COVID-19 Info](https://covid19-info-sempris.netlify.app/)**
+:mask: [COVID-19 Info](https://covid19-info-sempris.netlify.app/)
 
-📽️ **[Movie Aggregator](https://github.com/Sempris/movie-aggregator)**
+📽️ Movie Aggregator: [Live Project](https://rate-mix.cc/), [Repository](https://github.com/Sempris/movie-aggregator)
 
-:oncoming_bus: **[Bus Factor Analyzer](https://github.com/Sempris/bus-factor-analyzer)**
+:oncoming_bus: [Bus Factor Analyzer](https://github.com/Sempris/bus-factor-analyzer)
 
 :hearts: **My hobbies are :computer: coding, :video_game: computer games, :game_die: tabletop games, :basketball: basketball, :ping_pong: ping-pong**
 

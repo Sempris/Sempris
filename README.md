@@ -10,13 +10,13 @@
 
 :briefcase: **Feel free to check some examples of my code, for instance:**
 
-🌱 [Meter reading](https://github.com/Sempris/allotment) for allotment garden associations
+📽️ Movie Aggregator: [Live Project](https://rate-mix.cc/), [Repository](https://github.com/Sempris/movie-aggregator)
 
 :game_die: Randomizer for Civilization V: [Live Project](https://sempris.github.io/civ_randomizer/), [Repository](https://github.com/Sempris/civ_randomizer)
 
 :mask: COVID-19 Info: [Live Project](https://covid19-info-sempris.netlify.app/), [Repository](https://github.com/Sempris/covid-19)
 
-📽️ Movie Aggregator: [Live Project](https://rate-mix.cc/), [Repository](https://github.com/Sempris/movie-aggregator)
+🌱 [Meter reading](https://github.com/Sempris/allotment) for allotment garden associations
 
 :oncoming_bus: [Bus Factor Analyzer](https://github.com/Sempris/bus-factor-analyzer)
 
